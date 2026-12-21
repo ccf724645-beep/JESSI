@@ -1,0 +1,480 @@
+[21дек.2026 09:57:39.313] [main/INFO] [net.neoforged.fml.startup.Entrypoint/]: JVM Uptime at startup: 503ms
+[21дек.2026 09:57:39.323] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Starting FancyModLoader version 12.0.17 (DEDICATED_SERVER in PROD)
+[21дек.2026 09:57:39.324] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Game directory: /var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server
+[21дек.2026 09:57:39.366] [main/INFO] [net.neoforged.fml.loading.EarlyServiceDiscovery/]: Found 2 early service jars (out of 69) in 23ms
+[21дек.2026 09:57:39.366] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Loading FML Early Services:
+[21дек.2026 09:57:39.367] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - libraries/net/neoforged/fancymodloader/earlydisplay/12.0.17/earlydisplay-12.0.17.jar
+[21дек.2026 09:57:39.368] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - libraries/net/neoforged/fancymodloader/loader/12.0.17/loader-12.0.17.jar
+[21дек.2026 09:57:39.370] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Not loading early display in headless mode.
+[21дек.2026 09:57:39.385] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.GameLocator/]: Failed to find common Minecraft classes and resources on the classpath. Assuming we're launching production.
+[21дек.2026 09:57:39.914] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 56 dependencies adding them to mods collection
+[21дек.2026 09:57:39.916] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Cloud Command Framework 2.1.0 (cloud)
+		Floodgate 2.2.7-SNAPSHOT (floodgate)
+		Geyser 2.12.2-SNAPSHOT (geyser_neoforge)
+		Minecraft 26.3 (minecraft)
+		NeoForge 26.3.0.119 (neoforge)
+[21дек.2026 09:57:40.157] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=FML Env=SERVER
+[21дек.2026 09:57:40.170] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Loading FML Plugins:
+[21дек.2026 09:57:40.171] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > netty-external-signaling-2.0.0.CR6-20261211.185005-30.jar
+[21дек.2026 09:57:40.171] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > netty-transport-nethernet-2.0.0.CR6-20261211.185005-30.jar
+[21дек.2026 09:57:40.171] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > bstats-base-3.1.0.jar
+[21дек.2026 09:57:40.171] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > netty-transport-raknet-2.0.0.CR6-20261211.185005-30.jar
+[21дек.2026 09:57:40.172] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > libdatachannel-java-arch-detect-0.24.6.0-20261211.180842-17.jar
+[21дек.2026 09:57:40.172] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > cloud-neoforge-2.1.0.jar > cloud-brigadier-2.0.1.jar
+[21дек.2026 09:57:40.172] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > protocol-26.3-4.jar
+[21дек.2026 09:57:40.172] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > bcpkix-jdk18on-1.85.jar
+[21дек.2026 09:57:40.172] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Floodgate-Neoforge-2.2.7-b69 2.jar > aopalliance-1.0.jar
+[21дек.2026 09:57:40.173] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > adventure-key-5.2.0.jar
+[21дек.2026 09:57:40.173] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > expiringmap-0.5.10.jar
+[21дек.2026 09:57:40.173] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Floodgate-Neoforge-2.2.7-b69 2.jar > lmbda-2.0.0.jar
+[21дек.2026 09:57:40.173] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Floodgate-Neoforge-2.2.7-b69 2.jar > events-1.1-SNAPSHOT.jar
+[21дек.2026 09:57:40.174] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > bcprov-jdk18on-1.85.2.jar
+[21дек.2026 09:57:40.174] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Floodgate-Neoforge-2.2.7-b69 2.jar > Java-WebSocket-1.6.0.jar
+[21дек.2026 09:57:40.174] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > libdatachannel-java-0.24.6.0-20261211.180842-17.jar
+[21дек.2026 09:57:40.174] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > base-api-1.0.3.jar
+[21дек.2026 09:57:40.174] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > adventure-text-serializer-plain-5.2.0.jar
+[21дек.2026 09:57:40.175] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > netty-transport-common-2.0.0.CR6-SNAPSHOT.jar
+[21дек.2026 09:57:40.175] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > nbt-3.1.0.Final.jar
+[21дек.2026 09:57:40.175] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > adventure-text-serializer-legacy-5.2.0.jar
+[21дек.2026 09:57:40.175] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > natives-1.0.3.jar
+[21дек.2026 09:57:40.175] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Floodgate-Neoforge-2.2.7-b69 2.jar > jakarta.inject-api-2.0.1.jar
+[21дек.2026 09:57:40.176] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > adventure-text-serializer-json-5.2.0.jar
+[21дек.2026 09:57:40.176] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > jspecify-1.0.0.jar
+[21дек.2026 09:57:40.176] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > cloud-neoforge-2.1.0.jar > cloud-services-2.1.0.jar
+[21дек.2026 09:57:40.176] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Floodgate-Neoforge-2.2.7-b69 2.jar > javax.inject-1.jar
+[21дек.2026 09:57:40.176] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > snakeyaml-2.2.jar
+[21дек.2026 09:57:40.177] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > cloud-neoforge-2.1.0.jar > cloud-core-2.1.0.jar
+[21дек.2026 09:57:40.177] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > annotations-24.0.0.jar
+[21дек.2026 09:57:40.177] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > adventure-text-serializer-commons-5.2.0.jar
+[21дек.2026 09:57:40.177] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > immutable-2.0.jar
+[21дек.2026 09:57:40.177] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > common-1.1-20240521.000109-3.jar
+[21дек.2026 09:57:40.178] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Floodgate-Neoforge-2.2.7-b69 2.jar > cumulus-1.1.2.jar
+[21дек.2026 09:57:40.178] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > common-3.0.0.Beta15-20261129.211426-8.jar
+[21дек.2026 09:57:40.178] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > MinecraftAuth-5.0.0.jar
+[21дек.2026 09:57:40.178] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > adventure-text-serializer-gson-5.2.0.jar
+[21дек.2026 09:57:40.178] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > aircompressor-2.0.3.jar
+[21дек.2026 09:57:40.179] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > bedrock-codec-3.0.0.Beta15-20261129.211426-8.jar
+[21дек.2026 09:57:40.179] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > text-serializer-nbt-0.2.1.jar
+[21дек.2026 09:57:40.179] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > bedrock-connection-3.0.0.Beta15-20261129.211426-8.jar
+[21дек.2026 09:57:40.179] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > jsr305-3.0.2.jar
+[21дек.2026 09:57:40.179] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > j2objc-annotations-1.3.jar
+[21дек.2026 09:57:40.180] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > netty-codec-haproxy-4.2.20.Final.jar
+[21дек.2026 09:57:40.180] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > jose4j-0.9.6.jar
+[21дек.2026 09:57:40.180] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > option-1.1.0.jar
+[21дек.2026 09:57:40.181] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > adventure-api-5.2.0.jar
+[21дек.2026 09:57:40.181] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > common-2.12.2-SNAPSHOT.jar
+[21дек.2026 09:57:40.181] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > cloud-neoforge-2.1.0.jar > geantyref-1.3.16.jar
+[21дек.2026 09:57:40.181] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > bcutil-jdk18on-1.85.jar
+[21дек.2026 09:57:40.182] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > gson-1.9.0.jar
+[21дек.2026 09:57:40.182] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - ~libraries/net/neoforged/neoforge/26.3.0.119/neoforge-26.3.0.119-universal.jar > net.neoforged.neoforge-coremods-26.3.0.119.jar
+[21дек.2026 09:57:40.182] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - mods/Geyser-NeoForge 2.jar > httpclient-1.9.0.jar
+[21дек.2026 09:57:40.307] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Building game content classloader:
+ - cloud (jar(mods/Floodgate-Neoforge-2.2.7-b69 2.jar > cloud-neoforge-2.1.0.jar))
+ - floodgate (jar(mods/Floodgate-Neoforge-2.2.7-b69 2.jar))
+ - geyser_neoforge (jar(mods/Geyser-NeoForge 2.jar))
+ - minecraft (jar(~libraries/net/neoforged/minecraft-server-patched/26.3.0.119/minecraft-server-patched-26.3.0.119.jar))
+ - mixinextras.neoforge (jar(~libraries/net/neoforged/neoforge/26.3.0.119/neoforge-26.3.0.119-universal.jar > mixinextras-neoforge-0.5.5.jar))
+ - neoforge (jar(~libraries/net/neoforged/neoforge/26.3.0.119/neoforge-26.3.0.119-universal.jar))
+ - net.neoforged.fml.generated (empty(VirtualJar/net.neoforged.fml.generated))
+ - org.incendo.cloud.minecraft.modded.common (jar(mods/Geyser-NeoForge 2.jar > cloud-neoforge-2.1.0.jar > org.incendo.cloud-minecraft-modded-common-2.1.0.jar))
+[21дек.2026 09:57:40.327] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Built game content classloader in 48ms
+[21дек.2026 09:57:40.763] [main/WARN] [net.minecraft.SystemReport/]: Failed retrieving info for group processor
+java.lang.UnsatisfiedLinkError: /private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp: dlopen(/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp, 0x0001): tried: '/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp' (mach-o file (/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp), but incompatible platform (have 'macOS', need 'iOS')), '/private/preboot/Cryptexes/OS/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp' (no such file), '/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-
+	at java.base/jdk.internal.loader.NativeLibraries.load(Native Method) ~[?:?]
+	at java.base/jdk.internal.loader.NativeLibraries$NativeLibraryImpl.open(Unknown Source) ~[?:?]
+	at java.base/jdk.internal.loader.NativeLibraries.loadLibrary(Unknown Source) ~[?:?]
+	at java.base/jdk.internal.loader.NativeLibraries.loadLibrary(Unknown Source) ~[?:?]
+	at java.base/java.lang.ClassLoader.loadLibrary(Unknown Source) ~[?:?]
+	at java.base/java.lang.Runtime.load0(Unknown Source) ~[?:?]
+	at java.base/java.lang.System.load(Unknown Source) ~[?:?]
+	at com.sun.jna.Native.loadNativeDispatchLibraryFromClasspath(Native.java:1041) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Native.loadNativeDispatchLibrary(Native.java:1011) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Native.<clinit>(Native.java:221) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.platform.mac.SystemB.<clinit>(SystemB.java:40) ~[jna-platform-5.17.0.jar:5.17.0 (b0)]
+	at oshi.util.platform.mac.SysctlUtil.sysctl(SysctlUtil.java:52) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.util.platform.mac.SysctlUtil.sysctl(SysctlUtil.java:40) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacCentralProcessor.initProcessorCounts(MacCentralProcessor.java:138) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.common.AbstractCentralProcessor.<init>(AbstractCentralProcessor.java:68) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacCentralProcessor.<init>(MacCentralProcessor.java:51) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacHardwareAbstractionLayer.createProcessor(MacHardwareAbstractionLayer.java:42) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.util.Memoizer$1.get(Memoizer.java:65) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.common.AbstractHardwareAbstractionLayer.getProcessor(AbstractHardwareAbstractionLayer.java:48) ~[oshi-core-6.9.0.jar:6.9.0]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$putHardware$0(SystemReport.java:105) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.putHardware(SystemReport.java:105) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$new$6(SystemReport.java:67) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.<init>(SystemReport.java:67) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.CrashReport.<init>(CrashReport.java:32) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.CrashReport.preload(CrashReport.java:226) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.server.Main.main(Main.java:109) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at net.neoforged.fml.startup.Server.main(Server.java:19) ~[loader-12.0.17.jar:12.0]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[?:?]
+	at net.neoforged.serverstarterjar.Main.mainLaunch(Main.java:306) [server.jar:0.1.35]
+	at net.neoforged.serverstarterjar.Main.main(Main.java:76) [server.jar:0.1.35]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[?:?]
+	at net.neoforged.serverstarterjar.Main8.main(Main8.java:19) [server.jar:0.1.35]
+[21дек.2026 09:57:40.776] [main/WARN] [net.minecraft.SystemReport/]: Failed to get system info for Virtual memory max (MiB)
+java.lang.NoClassDefFoundError: Could not initialize class com.sun.jna.platform.mac.SystemB
+	at oshi.util.platform.mac.SysctlUtil.sysctl(SysctlUtil.java:72) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacGlobalMemory.queryPhysMem(MacGlobalMemory.java:138) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.util.Memoizer$1.get(Memoizer.java:65) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacGlobalMemory.getTotal(MacGlobalMemory.java:55) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacVirtualMemory.getVirtualMax(MacVirtualMemory.java:62) ~[oshi-core-6.9.0.jar:6.9.0]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$putVirtualMemory$0(SystemReport.java:143) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.setDetail(SystemReport.java:96) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.putVirtualMemory(SystemReport.java:143) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$putMemory$1(SystemReport.java:151) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.putMemory(SystemReport.java:151) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$putHardware$2(SystemReport.java:107) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.putHardware(SystemReport.java:107) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$new$6(SystemReport.java:67) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.<init>(SystemReport.java:67) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.CrashReport.<init>(CrashReport.java:32) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.CrashReport.preload(CrashReport.java:226) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.server.Main.main(Main.java:109) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at net.neoforged.fml.startup.Server.main(Server.java:19) ~[loader-12.0.17.jar:12.0]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[?:?]
+	at net.neoforged.serverstarterjar.Main.mainLaunch(Main.java:306) [server.jar:0.1.35]
+	at net.neoforged.serverstarterjar.Main.main(Main.java:76) [server.jar:0.1.35]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[?:?]
+	at net.neoforged.serverstarterjar.Main8.main(Main8.java:19) [server.jar:0.1.35]
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.UnsatisfiedLinkError: /private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp: dlopen(/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp, 0x0001): tried: '/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp' (mach-o file (/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp), but incompatible platform (have 'macOS', need 'iOS')), '/private/preboot/Cryptexes/OS/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp' (no such file), '/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB- [in thread "main"]
+	at java.base/jdk.internal.loader.NativeLibraries.load(Native Method) ~[?:?]
+	at java.base/jdk.internal.loader.NativeLibraries$NativeLibraryImpl.open(Unknown Source) ~[?:?]
+	at java.base/jdk.internal.loader.NativeLibraries.loadLibrary(Unknown Source) ~[?:?]
+	at java.base/jdk.internal.loader.NativeLibraries.loadLibrary(Unknown Source) ~[?:?]
+	at java.base/java.lang.ClassLoader.loadLibrary(Unknown Source) ~[?:?]
+	at java.base/java.lang.Runtime.load0(Unknown Source) ~[?:?]
+	at java.base/java.lang.System.load(Unknown Source) ~[?:?]
+	at com.sun.jna.Native.loadNativeDispatchLibraryFromClasspath(Native.java:1041) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Native.loadNativeDispatchLibrary(Native.java:1011) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Native.<clinit>(Native.java:221) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.platform.mac.SystemB.<clinit>(SystemB.java:40) ~[jna-platform-5.17.0.jar:5.17.0 (b0)]
+	at oshi.util.platform.mac.SysctlUtil.sysctl(SysctlUtil.java:52) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.util.platform.mac.SysctlUtil.sysctl(SysctlUtil.java:40) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacCentralProcessor.initProcessorCounts(MacCentralProcessor.java:138) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.common.AbstractCentralProcessor.<init>(AbstractCentralProcessor.java:68) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacCentralProcessor.<init>(MacCentralProcessor.java:51) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacHardwareAbstractionLayer.createProcessor(MacHardwareAbstractionLayer.java:42) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.util.Memoizer$1.get(Memoizer.java:65) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.common.AbstractHardwareAbstractionLayer.getProcessor(AbstractHardwareAbstractionLayer.java:48) ~[oshi-core-6.9.0.jar:6.9.0]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$putHardware$0(SystemReport.java:105) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.putHardware(SystemReport.java:105) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	... 14 more
+[21дек.2026 09:57:40.781] [main/WARN] [net.minecraft.SystemReport/]: Failed to get system info for Virtual memory used (MiB)
+java.lang.NoClassDefFoundError: Could not initialize class com.sun.jna.platform.mac.SystemB
+	at oshi.util.platform.mac.SysctlUtil.sysctl(SysctlUtil.java:72) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacGlobalMemory.queryPhysMem(MacGlobalMemory.java:138) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.util.Memoizer$1.get(Memoizer.java:65) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacGlobalMemory.getTotal(MacGlobalMemory.java:55) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacVirtualMemory.getVirtualInUse(MacVirtualMemory.java:67) ~[oshi-core-6.9.0.jar:6.9.0]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$putVirtualMemory$1(SystemReport.java:144) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.setDetail(SystemReport.java:96) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.putVirtualMemory(SystemReport.java:144) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$putMemory$1(SystemReport.java:151) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.putMemory(SystemReport.java:151) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$putHardware$2(SystemReport.java:107) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.putHardware(SystemReport.java:107) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$new$6(SystemReport.java:67) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.<init>(SystemReport.java:67) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.CrashReport.<init>(CrashReport.java:32) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.CrashReport.preload(CrashReport.java:226) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.server.Main.main(Main.java:109) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at net.neoforged.fml.startup.Server.main(Server.java:19) ~[loader-12.0.17.jar:12.0]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[?:?]
+	at net.neoforged.serverstarterjar.Main.mainLaunch(Main.java:306) [server.jar:0.1.35]
+	at net.neoforged.serverstarterjar.Main.main(Main.java:76) [server.jar:0.1.35]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[?:?]
+	at net.neoforged.serverstarterjar.Main8.main(Main8.java:19) [server.jar:0.1.35]
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.UnsatisfiedLinkError: /private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp: dlopen(/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp, 0x0001): tried: '/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp' (mach-o file (/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp), but incompatible platform (have 'macOS', need 'iOS')), '/private/preboot/Cryptexes/OS/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp' (no such file), '/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB- [in thread "main"]
+	at java.base/jdk.internal.loader.NativeLibraries.load(Native Method) ~[?:?]
+	at java.base/jdk.internal.loader.NativeLibraries$NativeLibraryImpl.open(Unknown Source) ~[?:?]
+	at java.base/jdk.internal.loader.NativeLibraries.loadLibrary(Unknown Source) ~[?:?]
+	at java.base/jdk.internal.loader.NativeLibraries.loadLibrary(Unknown Source) ~[?:?]
+	at java.base/java.lang.ClassLoader.loadLibrary(Unknown Source) ~[?:?]
+	at java.base/java.lang.Runtime.load0(Unknown Source) ~[?:?]
+	at java.base/java.lang.System.load(Unknown Source) ~[?:?]
+	at com.sun.jna.Native.loadNativeDispatchLibraryFromClasspath(Native.java:1041) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Native.loadNativeDispatchLibrary(Native.java:1011) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Native.<clinit>(Native.java:221) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.platform.mac.SystemB.<clinit>(SystemB.java:40) ~[jna-platform-5.17.0.jar:5.17.0 (b0)]
+	at oshi.util.platform.mac.SysctlUtil.sysctl(SysctlUtil.java:52) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.util.platform.mac.SysctlUtil.sysctl(SysctlUtil.java:40) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacCentralProcessor.initProcessorCounts(MacCentralProcessor.java:138) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.common.AbstractCentralProcessor.<init>(AbstractCentralProcessor.java:68) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacCentralProcessor.<init>(MacCentralProcessor.java:51) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacHardwareAbstractionLayer.createProcessor(MacHardwareAbstractionLayer.java:42) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.util.Memoizer$1.get(Memoizer.java:65) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.common.AbstractHardwareAbstractionLayer.getProcessor(AbstractHardwareAbstractionLayer.java:48) ~[oshi-core-6.9.0.jar:6.9.0]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$putHardware$0(SystemReport.java:105) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.putHardware(SystemReport.java:105) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	... 14 more
+[21дек.2026 09:57:40.784] [main/WARN] [net.minecraft.SystemReport/]: Failed to get system info for Swap memory total (MiB)
+java.lang.NoClassDefFoundError: Could not initialize class com.sun.jna.Native
+	at com.sun.jna.Structure.setAlignType(Structure.java:298) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Structure.<init>(Structure.java:215) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Structure.<init>(Structure.java:211) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Structure.<init>(Structure.java:198) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Structure.<init>(Structure.java:190) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.platform.mac.SystemB$XswUsage.<init>(SystemB.java:348) ~[jna-platform-5.17.0.jar:5.17.0 (b0)]
+	at oshi.jna.Struct$CloseableXswUsage.<init>(Struct.java:96) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacVirtualMemory.querySwapUsage(MacVirtualMemory.java:83) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.util.Memoizer$1.get(Memoizer.java:65) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacVirtualMemory.getSwapTotal(MacVirtualMemory.java:57) ~[oshi-core-6.9.0.jar:6.9.0]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$putVirtualMemory$2(SystemReport.java:145) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.setDetail(SystemReport.java:96) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.putVirtualMemory(SystemReport.java:145) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$putMemory$1(SystemReport.java:151) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.putMemory(SystemReport.java:151) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$putHardware$2(SystemReport.java:107) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.putHardware(SystemReport.java:107) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$new$6(SystemReport.java:67) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.<init>(SystemReport.java:67) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.CrashReport.<init>(CrashReport.java:32) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.CrashReport.preload(CrashReport.java:226) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.server.Main.main(Main.java:109) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at net.neoforged.fml.startup.Server.main(Server.java:19) ~[loader-12.0.17.jar:12.0]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[?:?]
+	at net.neoforged.serverstarterjar.Main.mainLaunch(Main.java:306) [server.jar:0.1.35]
+	at net.neoforged.serverstarterjar.Main.main(Main.java:76) [server.jar:0.1.35]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[?:?]
+	at net.neoforged.serverstarterjar.Main8.main(Main8.java:19) [server.jar:0.1.35]
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.UnsatisfiedLinkError: /private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp: dlopen(/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp, 0x0001): tried: '/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp' (mach-o file (/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp), but incompatible platform (have 'macOS', need 'iOS')), '/private/preboot/Cryptexes/OS/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp' (no such file), '/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB- [in thread "main"]
+	at java.base/jdk.internal.loader.NativeLibraries.load(Native Method) ~[?:?]
+	at java.base/jdk.internal.loader.NativeLibraries$NativeLibraryImpl.open(Unknown Source) ~[?:?]
+	at java.base/jdk.internal.loader.NativeLibraries.loadLibrary(Unknown Source) ~[?:?]
+	at java.base/jdk.internal.loader.NativeLibraries.loadLibrary(Unknown Source) ~[?:?]
+	at java.base/java.lang.ClassLoader.loadLibrary(Unknown Source) ~[?:?]
+	at java.base/java.lang.Runtime.load0(Unknown Source) ~[?:?]
+	at java.base/java.lang.System.load(Unknown Source) ~[?:?]
+	at com.sun.jna.Native.loadNativeDispatchLibraryFromClasspath(Native.java:1041) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Native.loadNativeDispatchLibrary(Native.java:1011) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Native.<clinit>(Native.java:221) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.platform.mac.SystemB.<clinit>(SystemB.java:40) ~[jna-platform-5.17.0.jar:5.17.0 (b0)]
+	at oshi.util.platform.mac.SysctlUtil.sysctl(SysctlUtil.java:52) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.util.platform.mac.SysctlUtil.sysctl(SysctlUtil.java:40) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacCentralProcessor.initProcessorCounts(MacCentralProcessor.java:138) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.common.AbstractCentralProcessor.<init>(AbstractCentralProcessor.java:68) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacCentralProcessor.<init>(MacCentralProcessor.java:51) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacHardwareAbstractionLayer.createProcessor(MacHardwareAbstractionLayer.java:42) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.util.Memoizer$1.get(Memoizer.java:65) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.common.AbstractHardwareAbstractionLayer.getProcessor(AbstractHardwareAbstractionLayer.java:48) ~[oshi-core-6.9.0.jar:6.9.0]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$putHardware$0(SystemReport.java:105) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.putHardware(SystemReport.java:105) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	... 14 more
+[21дек.2026 09:57:40.787] [main/WARN] [net.minecraft.SystemReport/]: Failed to get system info for Swap memory used (MiB)
+java.lang.NoClassDefFoundError: Could not initialize class com.sun.jna.Native
+	at com.sun.jna.Structure.setAlignType(Structure.java:298) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Structure.<init>(Structure.java:215) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Structure.<init>(Structure.java:211) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Structure.<init>(Structure.java:198) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Structure.<init>(Structure.java:190) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.platform.mac.SystemB$XswUsage.<init>(SystemB.java:348) ~[jna-platform-5.17.0.jar:5.17.0 (b0)]
+	at oshi.jna.Struct$CloseableXswUsage.<init>(Struct.java:96) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacVirtualMemory.querySwapUsage(MacVirtualMemory.java:83) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.util.Memoizer$1.get(Memoizer.java:65) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacVirtualMemory.getSwapUsed(MacVirtualMemory.java:52) ~[oshi-core-6.9.0.jar:6.9.0]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$putVirtualMemory$3(SystemReport.java:146) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.setDetail(SystemReport.java:96) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.putVirtualMemory(SystemReport.java:146) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$putMemory$1(SystemReport.java:151) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.putMemory(SystemReport.java:151) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$putHardware$2(SystemReport.java:107) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.putHardware(SystemReport.java:107) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$new$6(SystemReport.java:67) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.<init>(SystemReport.java:67) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.CrashReport.<init>(CrashReport.java:32) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.CrashReport.preload(CrashReport.java:226) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.server.Main.main(Main.java:109) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at net.neoforged.fml.startup.Server.main(Server.java:19) ~[loader-12.0.17.jar:12.0]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[?:?]
+	at net.neoforged.serverstarterjar.Main.mainLaunch(Main.java:306) [server.jar:0.1.35]
+	at net.neoforged.serverstarterjar.Main.main(Main.java:76) [server.jar:0.1.35]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[?:?]
+	at net.neoforged.serverstarterjar.Main8.main(Main8.java:19) [server.jar:0.1.35]
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.UnsatisfiedLinkError: /private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp: dlopen(/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp, 0x0001): tried: '/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp' (mach-o file (/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp), but incompatible platform (have 'macOS', need 'iOS')), '/private/preboot/Cryptexes/OS/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp' (no such file), '/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB- [in thread "main"]
+	at java.base/jdk.internal.loader.NativeLibraries.load(Native Method) ~[?:?]
+	at java.base/jdk.internal.loader.NativeLibraries$NativeLibraryImpl.open(Unknown Source) ~[?:?]
+	at java.base/jdk.internal.loader.NativeLibraries.loadLibrary(Unknown Source) ~[?:?]
+	at java.base/jdk.internal.loader.NativeLibraries.loadLibrary(Unknown Source) ~[?:?]
+	at java.base/java.lang.ClassLoader.loadLibrary(Unknown Source) ~[?:?]
+	at java.base/java.lang.Runtime.load0(Unknown Source) ~[?:?]
+	at java.base/java.lang.System.load(Unknown Source) ~[?:?]
+	at com.sun.jna.Native.loadNativeDispatchLibraryFromClasspath(Native.java:1041) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Native.loadNativeDispatchLibrary(Native.java:1011) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Native.<clinit>(Native.java:221) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.platform.mac.SystemB.<clinit>(SystemB.java:40) ~[jna-platform-5.17.0.jar:5.17.0 (b0)]
+	at oshi.util.platform.mac.SysctlUtil.sysctl(SysctlUtil.java:52) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.util.platform.mac.SysctlUtil.sysctl(SysctlUtil.java:40) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacCentralProcessor.initProcessorCounts(MacCentralProcessor.java:138) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.common.AbstractCentralProcessor.<init>(AbstractCentralProcessor.java:68) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacCentralProcessor.<init>(MacCentralProcessor.java:51) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacHardwareAbstractionLayer.createProcessor(MacHardwareAbstractionLayer.java:42) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.util.Memoizer$1.get(Memoizer.java:65) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.common.AbstractHardwareAbstractionLayer.getProcessor(AbstractHardwareAbstractionLayer.java:48) ~[oshi-core-6.9.0.jar:6.9.0]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$putHardware$0(SystemReport.java:105) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.putHardware(SystemReport.java:105) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	... 14 more
+[21дек.2026 09:57:40.797] [main/WARN] [net.minecraft.SystemReport/]: Failed retrieving info for group software
+java.lang.NoClassDefFoundError: Could not initialize class com.sun.jna.Native
+	at com.sun.jna.Structure.setAlignType(Structure.java:298) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Structure.<init>(Structure.java:215) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Structure.<init>(Structure.java:211) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Structure.<init>(Structure.java:198) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Structure.<init>(Structure.java:190) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.platform.mac.SystemB$Timeval.<init>(SystemB.java:511) ~[jna-platform-5.17.0.jar:5.17.0 (b0)]
+	at oshi.jna.Struct$CloseableTimeval.<init>(Struct.java:75) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.software.os.mac.MacOperatingSystem.<clinit>(MacOperatingSystem.java:76) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.SystemInfo.createOperatingSystem(SystemInfo.java:87) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.util.Memoizer$1.get(Memoizer.java:65) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.SystemInfo.getOperatingSystem(SystemInfo.java:76) ~[oshi-core-6.9.0.jar:6.9.0]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.putSoftware(SystemReport.java:112) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$new$7(SystemReport.java:68) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.<init>(SystemReport.java:68) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.CrashReport.<init>(CrashReport.java:32) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.CrashReport.preload(CrashReport.java:226) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.server.Main.main(Main.java:109) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at net.neoforged.fml.startup.Server.main(Server.java:19) ~[loader-12.0.17.jar:12.0]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[?:?]
+	at net.neoforged.serverstarterjar.Main.mainLaunch(Main.java:306) [server.jar:0.1.35]
+	at net.neoforged.serverstarterjar.Main.main(Main.java:76) [server.jar:0.1.35]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[?:?]
+	at net.neoforged.serverstarterjar.Main8.main(Main8.java:19) [server.jar:0.1.35]
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.UnsatisfiedLinkError: /private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp: dlopen(/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp, 0x0001): tried: '/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp' (mach-o file (/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp), but incompatible platform (have 'macOS', need 'iOS')), '/private/preboot/Cryptexes/OS/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB-DF08481DD579/Documents/servers/Server/Library/Caches/JNA/temp/jna8339859021155308098.tmp' (no such file), '/private/var/mobile/Containers/Data/Application/CDF662FE-7B6A-4F1E-84EB- [in thread "main"]
+	at java.base/jdk.internal.loader.NativeLibraries.load(Native Method) ~[?:?]
+	at java.base/jdk.internal.loader.NativeLibraries$NativeLibraryImpl.open(Unknown Source) ~[?:?]
+	at java.base/jdk.internal.loader.NativeLibraries.loadLibrary(Unknown Source) ~[?:?]
+	at java.base/jdk.internal.loader.NativeLibraries.loadLibrary(Unknown Source) ~[?:?]
+	at java.base/java.lang.ClassLoader.loadLibrary(Unknown Source) ~[?:?]
+	at java.base/java.lang.Runtime.load0(Unknown Source) ~[?:?]
+	at java.base/java.lang.System.load(Unknown Source) ~[?:?]
+	at com.sun.jna.Native.loadNativeDispatchLibraryFromClasspath(Native.java:1041) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Native.loadNativeDispatchLibrary(Native.java:1011) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.Native.<clinit>(Native.java:221) ~[jna-5.17.0.jar:5.17.0 (b0)]
+	at com.sun.jna.platform.mac.SystemB.<clinit>(SystemB.java:40) ~[jna-platform-5.17.0.jar:5.17.0 (b0)]
+	at oshi.util.platform.mac.SysctlUtil.sysctl(SysctlUtil.java:52) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.util.platform.mac.SysctlUtil.sysctl(SysctlUtil.java:40) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacCentralProcessor.initProcessorCounts(MacCentralProcessor.java:138) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.common.AbstractCentralProcessor.<init>(AbstractCentralProcessor.java:68) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacCentralProcessor.<init>(MacCentralProcessor.java:51) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.platform.mac.MacHardwareAbstractionLayer.createProcessor(MacHardwareAbstractionLayer.java:42) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.util.Memoizer$1.get(Memoizer.java:65) ~[oshi-core-6.9.0.jar:6.9.0]
+	at oshi.hardware.common.AbstractHardwareAbstractionLayer.getProcessor(AbstractHardwareAbstractionLayer.java:48) ~[oshi-core-6.9.0.jar:6.9.0]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$putHardware$0(SystemReport.java:105) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.putHardware(SystemReport.java:105) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.lambda$new$6(SystemReport.java:67) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.SystemReport.<init>(SystemReport.java:67) ~[minecraft-server-patched-26.3.0.119.jar:?]
+	... 11 more
+[21дек.2026 09:57:40.825] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[21дек.2026 09:57:44.115] [modloading-worker-3/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 26.3.0.119, for MC 26.3
+[21дек.2026 09:57:44.380] [modloading-worker-0/INFO] [geyser/]: Загрузка расширений...
+[21дек.2026 09:57:44.382] [modloading-worker-0/INFO] [geyser/]: Загружено расширений: 0
+[21дек.2026 09:57:45.060] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.VersionChecker/]: No mods enabled for version check
+[21дек.2026 09:57:45.144] [main/INFO] [com.mojang.authlib.services.MinecraftServicesDiscoveryService/]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[21дек.2026 09:57:46.400] [Worker-Main-4/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1866 advancements
+[21дек.2026 09:57:46.483] [main/INFO] [net.neoforged.neoforge.common.crafting.RecipePriorityManager/]: Loaded 0 recipe priority overrides
+[21дек.2026 09:57:46.603] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting minecraft server version 26.3
+[21дек.2026 09:57:46.603] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Loading properties
+[21дек.2026 09:57:46.603] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Default game type: SURVIVAL
+[21дек.2026 09:57:46.603] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[21дек.2026 09:57:46.692] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting Minecraft server on *:25565
+[21дек.2026 09:57:46.799] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Preparing level "world"
+[21дек.2026 09:57:46.985] [Server thread/INFO] [net.minecraft.server.level.progress.LoggingLevelLoadListener/]: Loading 0 persistent chunks...
+[21дек.2026 09:57:46.999] [Server thread/INFO] [net.minecraft.server.level.progress.LoggingLevelLoadListener/]: Time elapsed: 14 ms
+[21дек.2026 09:57:47.000] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (0.222s)! For help, type "help"
+[21дек.2026 09:57:47.000] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting remote control listener
+[21дек.2026 09:57:47.003] [Server thread/INFO] [net.minecraft.server.rcon.thread.GenericThread/]: Thread RCON Listener started
+[21дек.2026 09:57:47.004] [Server thread/INFO] [net.minecraft.server.rcon.thread.RconThread/]: RCON running on 0.0.0.0:25575
+[21дек.2026 09:57:47.006] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[21дек.2026 09:57:47.027] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[21дек.2026 09:57:47.032] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[21дек.2026 09:57:47.086] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[21дек.2026 09:57:47.986] [Server thread/INFO] [geyser/]: ******************************************
+[21дек.2026 09:57:47.987] [Server thread/INFO] [geyser/]: 
+[21дек.2026 09:57:47.987] [Server thread/INFO] [geyser/]: Загрузка Geyser версии 2.12.2-b1346 (git-master-f4f39b8)
+[21дек.2026 09:57:47.987] [Server thread/INFO] [geyser/]: 
+[21дек.2026 09:57:47.987] [Server thread/INFO] [geyser/]: ******************************************
+[21дек.2026 09:57:48.702] [Server thread/INFO] [geyser/]: Registered 199 custom block overrides.
+[21дек.2026 09:57:48.702] [Server thread/INFO] [geyser/]: Registered 2 custom block item overrides.
+[21дек.2026 09:57:48.702] [Server thread/INFO] [geyser/]: Registered 7 custom blocks.
+[21дек.2026 09:57:50.072] [Server thread/INFO] [geyser/]: Registered 1 custom items
+[21дек.2026 09:57:50.384] [Server thread/ERROR] [geyser/]: NetherNet will not start! Could not load its WebRTC native library on Mac OS X (aarch64): /private/var/mobile/Containers/Data/PluginKitPlugin/207B2549-35E9-491C-94F6-56453CCDF172/tmp/jessi/datachannel-java-11094665167087313003/libdatachannel-java.dylib: dlopen(/private/var/mobile/Containers/Data/PluginKitPlugin/207B2549-35E9-491C-94F6-56453CCDF172/tmp/jessi/datachannel-java-11094665167087313003/libdatachannel-java.dylib, 0x0001): tried: '/private/var/mobile/Containers/Data/PluginKitPlugin/207B2549-35E9-491C-94F6-56453CCDF172/tmp/jessi/datachannel-java-11094665167087313003/libdatachannel-java.dylib' (mach-o file (/private/var/mobile/Containers/Data/PluginKitPlugin/207B2549-35E9-491C-94F6-56453CCDF172/tmp/jessi/datachannel-java-11094665167087313003/libdatachannel-java.dylib), but incompatible platform (have 'macOS', need 'iOS')), '/private/preboot/Cryptexes/OS/private/var/mobile/Containers/Data/PluginKitPlugin/207B2549-35E9-491C-94F6-56453CCDF172/tmp/jessi/datachannel-java-11094665167087313003/libdatachannel-java.dylib' (no such file), '/private/var/mobile/Containers/Data/PluginKitPlugin/207B2549-3. This usually means a system library it depends on is not installed, or that it is not built for this platform.
+java.lang.UnsatisfiedLinkError: /private/var/mobile/Containers/Data/PluginKitPlugin/207B2549-35E9-491C-94F6-56453CCDF172/tmp/jessi/datachannel-java-11094665167087313003/libdatachannel-java.dylib: dlopen(/private/var/mobile/Containers/Data/PluginKitPlugin/207B2549-35E9-491C-94F6-56453CCDF172/tmp/jessi/datachannel-java-11094665167087313003/libdatachannel-java.dylib, 0x0001): tried: '/private/var/mobile/Containers/Data/PluginKitPlugin/207B2549-35E9-491C-94F6-56453CCDF172/tmp/jessi/datachannel-java-11094665167087313003/libdatachannel-java.dylib' (mach-o file (/private/var/mobile/Containers/Data/PluginKitPlugin/207B2549-35E9-491C-94F6-56453CCDF172/tmp/jessi/datachannel-java-11094665167087313003/libdatachannel-java.dylib), but incompatible platform (have 'macOS', need 'iOS')), '/private/preboot/Cryptexes/OS/private/var/mobile/Containers/Data/PluginKitPlugin/207B2549-35E9-491C-94F6-56453CCDF172/tmp/jessi/datachannel-java-11094665167087313003/libdatachannel-java.dylib' (no such file), '/private/var/mobile/Containers/Data/PluginKitPlugin/207B2549-3
+	at java.base/jdk.internal.loader.NativeLibraries.load(Native Method) ~[?:?]
+	at java.base/jdk.internal.loader.NativeLibraries$NativeLibraryImpl.open(Unknown Source) ~[?:?]
+	at java.base/jdk.internal.loader.NativeLibraries.loadLibrary(Unknown Source) ~[?:?]
+	at java.base/jdk.internal.loader.NativeLibraries.loadLibrary(Unknown Source) ~[?:?]
+	at java.base/java.lang.ClassLoader.loadLibrary(Unknown Source) ~[?:?]
+	at java.base/java.lang.Runtime.load0(Unknown Source) ~[?:?]
+	at java.base/java.lang.System.load(Unknown Source) ~[?:?]
+	at FML Plugins//tel.schich.libdatachannel.Platform.loadFromClassPath(Platform.java:188) ~[libdatachannel-java-0.24.6.0-20261211.180842-17.jar:?]
+	at FML Plugins//tel.schich.libdatachannel.Platform.loadExplicitLibrary(Platform.java:156) ~[libdatachannel-java-0.24.6.0-20261211.180842-17.jar:?]
+	at FML Plugins//tel.schich.libdatachannel.Platform.loadNativeLibrary(Platform.java:68) ~[libdatachannel-java-0.24.6.0-20261211.180842-17.jar:?]
+	at FML Plugins//tel.schich.libdatachannel.LibDataChannel.initialize(LibDataChannel.java:77) ~[libdatachannel-java-0.24.6.0-20261211.180842-17.jar:?]
+	at FML Plugins//tel.schich.libdatachannel.LibDataChannelArchDetect.initialize(LibDataChannelArchDetect.java:12) ~[libdatachannel-java-arch-detect-0.24.6.0-20261211.180842-17.jar:?]
+	at TRANSFORMER/geyser_neoforge@2.12.2-SNAPSHOT/org.geysermc.geyser.network.bedrock.nethernet.NetherNetServer.start(NetherNetServer.java:211) ~[Geyser-NeoForge%202.jar:?]
+	at TRANSFORMER/geyser_neoforge@2.12.2-SNAPSHOT/org.geysermc.geyser.GeyserImpl.startInstance(GeyserImpl.java:532) ~[Geyser-NeoForge%202.jar:?]
+	at TRANSFORMER/geyser_neoforge@2.12.2-SNAPSHOT/org.geysermc.geyser.GeyserImpl.initialize(GeyserImpl.java:277) ~[Geyser-NeoForge%202.jar:?]
+	at TRANSFORMER/geyser_neoforge@2.12.2-SNAPSHOT/org.geysermc.geyser.GeyserImpl.start(GeyserImpl.java:843) ~[Geyser-NeoForge%202.jar:?]
+	at TRANSFORMER/geyser_neoforge@2.12.2-SNAPSHOT/org.geysermc.geyser.platform.mod.GeyserModBootstrap.onGeyserEnable(GeyserModBootstrap.java:101) ~[Geyser-NeoForge%202.jar:?]
+	at TRANSFORMER/geyser_neoforge@2.12.2-SNAPSHOT/org.geysermc.geyser.platform.neoforge.GeyserNeoForgeBootstrap.onServerStarted(GeyserNeoForgeBootstrap.java:91) ~[Geyser-NeoForge%202.jar:?]
+	at net.neoforged.bus.ConsumerEventHandler.invoke(ConsumerEventHandler.java:27) ~[bus-8.0.5.jar:?]
+	at net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar:?]
+	at net.neoforged.bus.EventBus.post(EventBus.java:328) ~[bus-8.0.5.jar:?]
+	at TRANSFORMER/neoforge@26.3.0.119/net.neoforged.neoforge.server.ServerLifecycleHooks.handleServerStarted(ServerLifecycleHooks.java:113) ~[neoforge-26.3.0.119-universal.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:723) [minecraft-server-patched-26.3.0.119.jar:?]
+	at TRANSFORMER/minecraft@26.3/net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:300) [minecraft-server-patched-26.3.0.119.jar:?]
+	at java.base/java.lang.Thread.run(Unknown Source) [?:?]
+[21дек.2026 09:57:50.396] [Server thread/INFO] [geyser/]: Выполнено (2,41сек.)! Используйте команду /geyser help для помощи!
+[21дек.2026 09:57:50.435] [Server thread/INFO] [floodgate/]: На запуск Floodgate потребовалось 17мс
+[21дек.2026 09:58:28.327] [RCON Listener #1/INFO] [net.minecraft.server.rcon.thread.GenericThread/]: Thread RCON Client /127.0.0.1 started
+[21дек.2026 09:58:28.350] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: System chat: [Rcon: Stopping the server]
+[21дек.2026 09:58:28.351] [Server thread/INFO] [geyser/]: Выключение Geyser.
+[21дек.2026 09:58:28.357] [Server thread/INFO] [geyser/]: Geyser успешно выключен.
+[21дек.2026 09:58:28.475] [WebSocketConnectReadThread-77/INFO] [geyser/]: The skin uploader has been closed
+[21дек.2026 09:58:28.653] [RCON Client /127.0.0.1 #2/INFO] [net.minecraft.server.rcon.thread.RconClient/]: Thread RCON Client /127.0.0.1 shutting down
+[21дек.2026 09:58:30.452] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[21дек.2026 09:58:30.454] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[21дек.2026 09:58:30.454] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[21дек.2026 09:58:30.455] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[21дек.2026 09:58:30.481] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[21дек.2026 09:58:30.495] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[21дек.2026 09:58:30.559] [Server thread/INFO] [net.minecraft.server.rcon.thread.GenericThread/]: Thread RCON Listener stopped
+[21дек.2026 09:58:30.560] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Closing FML Loader 49be79b1
+[21дек.2026 09:58:30.575] [main/INFO] [net.neoforged.fml.ModLoader/]: Clearing ModLoader
